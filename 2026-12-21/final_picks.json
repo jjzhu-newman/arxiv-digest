@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-21",
+  "listing_label": "Monday, 21 December 2026",
+  "batch_note": "Monday, 21 December 2026 announcement (submissions Fri 14:00 to Mon 14:00 ET). The /new listing pages for all scanned categories displayed this label when checked. Checked against 701 previously recommended IDs (0 overlaps in this batch). Replacement submissions are excluded.",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "new_counts": {
+    "cond-mat": 106,
+    "quant-ph": 88,
+    "hep-th": 35,
+    "math-ph": 11,
+    "cs.LG": 143,
+    "stat.ML": 10
+  },
+  "cross_counts": {
+    "cond-mat": 45,
+    "quant-ph": 34,
+    "hep-th": 30,
+    "math-ph": 32,
+    "cs.LG": 121,
+    "stat.ML": 19
+  },
+  "selected_count": 12,
+  "top_picks": [
+    "2612.30081",
+    "2612.29945",
+    "2612.30504"
+  ],
+  "zotero": {
+    "live_available": false,
+    "cache_count": 187,
+    "cache_vintage_note": "live library offline; compared cached arXiv ID list and a local library copy by title",
+    "shortlist_exact_id_overlaps": [],
+    "nearby_notes": [
+      {
+        "id": "2612.29945",
+        "nearby_title": "Symmetry-resolved entanglement in critical non-hermitian systems",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.30205",
+        "nearby_title": "Ferroelectric switching of quantum anomalous hall effects in MnBi2Te4 films",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.30086",
+        "nearby_title": "Sensing with discrete time crystals",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.30081",
+      "title": "Orbital-Order-Driven Altermagnetism with Tunable Spin Transport and Floquet-Engineered Odd-Parity Symmetries",
+      "authors": "Shantanu Pathak, Saswata Bhattacharya",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "spintronics",
+        "Floquet"
+      ],
+      "url": "https://arxiv.org/abs/2612.30081",
+      "why_zh": "把交错磁、自旋输运与 Floquet 光控三条核心兴趣一次打通，且给出跨 d1–d7 构型的系统材料机制。",
+      "summary_zh": "作者在涵盖 d1–d7（不含 d3, d6）电子构型的二维蜂窝磁体中研究轨道序驱动的交错磁相，形成的单斜相产生高达 219 meV 的非相对论自旋劈裂（以 d 波为主，TiGeS3 含显著 g 波成分）并支持高自旋极化率与大自旋劈裂角的电荷–自旋转换。进一步引入圆偏振光进行 Floquet 调控，可将平衡态偶宇称交错磁响应转化为以 p 波和 f 波为主导的奇宇称自旋劈裂。"
+    },
+    {
+      "id": "2612.29945",
+      "title": "Observation of Critical Entanglement in Non-Hermitian Topological Phases",
+      "authors": "Jia-Hui Zhang, Jianning Han",
+      "subjects": "cond-mat.mes-hall; quant-ph",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "topology",
+        "entanglement"
+      ],
+      "url": "https://arxiv.org/abs/2612.29945",
+      "why_zh": "实验直击非厄米拓扑、双正交纠缠谱与临界纠缠交叉点，和本地库里非厄米临界纠缠文献一脉相承。",
+      "summary_zh": "作者利用拓扑电路搭建带可调长程跃迁的非互易 SSH 晶格，通过测量电压动力学重建时间演化算符并解析复能谱与双正交纠缠性质。实验表明，与线能隙相的面积律截然不同，绕数 W=1/2 与 3/2 的非厄米点能隙相均保留对数纠缠熵标度，且唯有 W=3/2 相在纠缠谱中出现一对带隙内纠缠模。"
+    },
+    {
+      "id": "2612.30504",
+      "title": "Long-Time Spectral Signatures of Dissipative Quantum Chaos",
+      "authors": "Kohei Kawabata, Keiji Saito",
+      "subjects": "cond-mat.stat-mech; cond-mat.mes-hall; nlin.CD; quant-ph",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "Liouvillian",
+        "quantum chaos"
+      ],
+      "url": "https://arxiv.org/abs/2612.30504",
+      "why_zh": "非厄米随机矩阵与开放量子系统 Liouvillian 谱统计的代表性理论进展，澄清了耗散量子混沌的关键争议。",
+      "summary_zh": "作者提出时间尺度分辨的 Liouvillian 谱统计，指出体复能谱反映瞬态动力学，而慢衰减本征模之间的长时间能级排斥才真正对应渐近半经典混沌动力学。在随机 Lindbladian、耗散量子受驱陀螺与自旋二聚体中，长时间能级间距比在半经典混沌区与规则区分别服从随机矩阵统计与泊松统计，统一了耗散混沌的谱与动力学判据。"
+    },
+    {
+      "id": "2612.29710",
+      "title": "Chiral Altermagnetism in V1/3NbS2",
+      "authors": "Yun Chen, Kesong Yang",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "spintronics",
+        "chirality"
+      ],
+      "url": "https://arxiv.org/abs/2612.29710",
+      "why_zh": "聚焦手性交错磁体的稳定性判据与手性可控自旋/轨道霍尔响应，直接贴合交错磁与自旋电子学方向。",
+      "summary_zh": "作者指出在磁性插层过渡金属硫族化合物 T_{1/3}MX_2 中，面内六重磁各向异性可在 DMI 足够弱时（如 V_{1/3}NbS_2）压制螺旋磁序并稳定共线手性交错磁。系统分析反常/自旋/轨道霍尔电导、Rashba–Edelstein 效应及 Kerr/Faraday 磁光响应对晶体手性的依赖，表明反转晶体手性即可有效切换相关输运与磁光响应。"
+    },
+    {
+      "id": "2612.30205",
+      "title": "Nonvolatile Ferroelectric Switching of the Anomalous Spin Hall Effect in MnBi2Te4/In2Se3 Heterostructures",
+      "authors": "X. Zhang, K. Rao, Zhi-Xin Guo",
+      "subjects": "cond-mat.mtrl-sci; cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "spintronics",
+        "spin-orbit",
+        "magnetic TI"
+      ],
+      "url": "https://arxiv.org/abs/2612.30205",
+      "why_zh": "把磁性拓扑绝缘体 MnBi2Te4、自旋贝里曲率与非易失反常自旋霍尔开关结合起来，与库中 MnBi2Te4 铁电调控文献高度呼应。",
+      "summary_zh": "第一性原理计算表明，铁电 In2Se3 衬底可对单层 MnBi2Te4 的反常自旋霍尔效应实现非易失开关。翻转铁电极化使能带排列在 I 型与 III 型间切换，触发 Gamma 点附近界面杂化并产生巨大自旋贝里曲率，在适度空穴掺杂下使两极化态的反常自旋霍尔电导相差 11–14 倍。"
+    },
+    {
+      "id": "2612.29973",
+      "title": "Composite Fermion Zero Modes and the Topology of Fractional Chern Insulators",
+      "authors": "Xiaodong Hu, Di Xiao",
+      "subjects": "cond-mat.str-el; cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "topology",
+        "FCI",
+        "moire",
+        "quantum geometry"
+      ],
+      "url": "https://arxiv.org/abs/2612.29973",
+      "why_zh": "从单粒子能带几何与量子度规出发给出莫尔体系任意陈数分数陈绝缘体的微观复合费米子理论，属于拓扑物态硬核工作。",
+      "summary_zh": "作者发展了任意陈数 C 布洛赫能带中的复合费米子微观理论，在椭圆极限下给出 Jain 填充的 Atiyah–Singer 指标 Ind(d_+)=2sp(1-C)+1 以计数 CF 零模。该理论统一解释了 C=1、C>=2 与 C=0 的 FCI 霍尔响应差异，在两种莫尔石墨烯模型中重现了 C=2 霍尔电导跳变与 C=0 类 Laughlin FCI，HyperDet 基态重叠达 92.5%–98.2%。"
+    },
+    {
+      "id": "2612.30524",
+      "title": "Structured light writes real-space Chern textures in topological insulator films",
+      "authors": "Mohammad Shafiei, Milorad V. Milošević",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "Floquet",
+        "topology",
+        "Chern texture"
+      ],
+      "url": "https://arxiv.org/abs/2612.30524",
+      "why_zh": "把常规全局 Floquet 调控推进到实空间可编程陈数纹理，兼具 Floquet 工程与拓扑边界态调控价值。",
+      "summary_zh": "作者证明缓变非共振结构光可在超薄拓扑绝缘体薄膜中建立光束斯托克斯纹理到材料实空间陈纹理的逐点映射：光强决定畴界，圆偏振螺旋度决定陈数符号。在 Bi2Se3 薄膜中，涡旋光束可写出量子反常霍尔环带，矢量与全庞加莱光束则构造出相邻反号陈数畴与成对同向手性通道。"
+    },
+    {
+      "id": "2612.30141",
+      "title": "Stiefel--Whitney Parents of Anomalous Floquet Phases",
+      "authors": "Volker Karle",
+      "subjects": "cond-mat.mes-hall; cond-mat.quant-gas; quant-ph",
+      "status": "new",
+      "tags": [
+        "Floquet",
+        "topology",
+        "Stiefel-Whitney"
+      ],
+      "url": "https://arxiv.org/abs/2612.30141",
+      "why_zh": "用第二 Stiefel–Whitney 拓扑不变量为反常 Floquet 绝缘体找到对称保护的母态，补齐 Floquet 拓扑分类直觉。",
+      "summary_zh": "作者构造了反常 Floquet 相的无能隙母态——循环 Floquet 金属，其第二 Stiefel–Whitney 数强制要求任意相邻准能带间存在奇数个狄拉克锥。破缺保护对称性的质量项同步打开所有能隙，依符号流入平庸相或反常 Floquet 绝缘体，并给出三能带最近邻 kagome 显式驱动协议。"
+    },
+    {
+      "id": "2612.29668",
+      "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
+      "authors": "Koray Aydoğan, Fiona J. Burnell, Kade Head-Marsden, Anthony W. Schlimgen",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "quantum sensing",
+        "Lindblad"
+      ],
+      "url": "https://arxiv.org/abs/2612.29668",
+      "why_zh": "横跨开放量子系统、非厄米有效描述与量子精密测量，系统拆解稳态耗散如何真正增强量子费舍尔信息。",
+      "summary_zh": "作者针对 Lindblad 二次超导高斯系统提出量子费舍尔信息分解方法，用以区分临界点、边界模与耗散对称性改变所导致的稳态灵敏度增强机制，并揭示了一类由环境相互作用激活、源自远离费米面能带交叉的新型传感通道。"
+    },
+    {
+      "id": "2612.30898",
+      "title": "Non-Markovianity as a Resource for Continuous Sensing",
+      "authors": "Jan Carlo Schumann, Robert Mattes, Albert Cabot, Igor Lesanovsky, Parvinder Solanki",
+      "subjects": "cond-mat.stat-mech; quant-ph",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "non-Markovian",
+        "quantum sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.30898",
+      "why_zh": "把非马尔可夫开放系统记忆效应直接转化为连续量子传感的精度资源，与开放系统＋量子传感双主线高度契合。",
+      "summary_zh": "作者基于层次运动方程建立了非马尔可夫结构热库下的连续量子传感框架，证明环境记忆不仅显著提升参数估计精度，还能缓解实际探测器不完美带来的性能损失；在多体情形下，环境记忆与集体效应可作为独立可调的互补资源协同放大灵敏度。"
+    },
+    {
+      "id": "2612.30086",
+      "title": "Quantum phase estimation with discrete time crystals and quasicrystals",
+      "authors": "Subhajit Podder, Sk Anisur, Sayan Choudhury",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "Floquet",
+        "time crystal",
+        "quantum sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.30086",
+      "why_zh": "把 Floquet 周期驱动下的离散时间晶体/准晶体用作海森堡标度量子传感探针，和库里时间晶体传感论文正好接上。",
+      "summary_zh": "作者研究周期受驱 LMG 模型中的离散时间晶体与准晶体在量子相位估计中的表现，发现长时间 QFI 在 DTC 相边界、DTQC 与混沌区均达海森堡标度，且 DTQC 相由于演化态被束缚在狭窄赤道带内，在宽参数范围内灵敏度高于延展混沌区。"
+    },
+    {
+      "id": "2612.30443",
+      "title": "BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs",
+      "authors": "Sawan Kumar, Souvik Chakraborty",
+      "subjects": "stat.ML; cs.LG",
+      "status": "new",
+      "tags": [
+        "PINN",
+        "physics-informed ML",
+        "PDE"
+      ],
+      "url": "https://arxiv.org/abs/2612.30443",
+      "why_zh": "直击 PINN 在多解分支非线性 PDE 上坍缩到单一分支的经典难题，属于物理信息神经网络方法层面的扎实推进。",
+      "summary_zh": "作者提出首个纯物理信息、无监督数据的变分扩散框架 BRAID，将离散分支不确定性与分支内连续不确定性解耦，仅用残差与边界能构成的物理吉布斯势训练频谱场解码器。在 1D 至 3D 五个基准上，单个 BRAID 模型在所有种子下完整找回全部目标解分支，显著优于 PINN 集成与物理信息神经算子。"
+    }
+  ]
+}
