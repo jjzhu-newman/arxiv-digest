@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-22",
+  "listing_label": "Tuesday, 22 December 2026",
+  "batch_note": "Tuesday, 22 December 2026 announcement (submissions Mon 14:00 to Tue 14:00 ET). Because arXiv's public /new listing pages still displayed Monday, 21 December 2026 when checked, this batch was assembled from newly announced v1 records for 2026-12-22 across cond-mat, quant-ph, hep-th, math-ph, stat.ML, plus targeted physics-informed/quantum queries in cs.LG. Checked against 713 previously recommended IDs (0 overlaps). Replacement submissions are excluded.",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "new_counts": {
+    "cond-mat": 208,
+    "quant-ph": 150,
+    "hep-th": 55,
+    "math-ph": 26,
+    "cs.LG": 0,
+    "stat.ML": 27
+  },
+  "cross_counts": {
+    "cond-mat": 63,
+    "quant-ph": 51,
+    "hep-th": 33,
+    "math-ph": 65,
+    "cs.LG": 0,
+    "stat.ML": 36
+  },
+  "selected_count": 12,
+  "top_picks": [
+    "2612.34905",
+    "2612.33054",
+    "2612.31492"
+  ],
+  "zotero": {
+    "live_available": false,
+    "cache_count": 187,
+    "cache_vintage_note": "live library offline; compared cached arXiv ID list and a local library copy by title",
+    "shortlist_exact_id_overlaps": [],
+    "nearby_notes": [
+      {
+        "id": "2612.34866",
+        "nearby_title": "Topological phase transition and bipolar skin effect in the su-schrieffer-heeger chain with nonreciprocal spin-orbital coupling",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.34866",
+        "nearby_title": "Topological states in one-dimensional PT-symmetric non-hermitian spin-orbit-coupled su-schrieffer-heeger lattices",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.34905",
+      "title": "Planar-Chiral $d$-Wave Altermagnetism",
+      "authors": "Yifan Li, Yixuan Che, Haifeng Lv, Xiaojun Wu, Jinlong Yang",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "spintronics",
+        "chirality"
+      ],
+      "url": "https://arxiv.org/abs/2612.34905",
+      "why_zh": "直击交错磁核心兴趣，把“平面手性”作为独立于时间反演的新自由度引入 d 波交错磁的自旋劈裂几何与自旋输运调控。",
+      "summary_zh": "作者指出四重自旋群对称性只约束 d 波交错磁非相对论自旋劈裂的交替符号，并不固定节点方向；引入平面手性会破除将节点钉扎在高对称轴上的附加对称性，使两个 d 波谐波发生混合。二维八带紧束缚模型展示出弯曲的自旋简并线及由平面手性 χ 和交换构型 η 标记的四个对称关联态，第一性原理计算预言二维菲那烯基共价网络 PLY4-TOP 为候选材料，电子掺杂后四个态可通过纵向与横向自旋电导加以区分。"
+    },
+    {
+      "id": "2612.31830",
+      "title": "Discovering advanced spin functionalities through large-scale DFT-based effective magnetic models",
+      "authors": "Yingwei Chen, Liangliang Hong, Hongyu Yu, Xiangang Wan, Hongjun Xiang, Xingao Gong",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "topology",
+        "high-throughput DFT"
+      ],
+      "url": "https://arxiv.org/abs/2612.31830",
+      "why_zh": "大规模高通量筛选室温交错磁体与磁性拓扑材料，提供一批可直接查证的候选体系清单。",
+      "summary_zh": "作者构建了一套从第一性原理能量与自旋力自动拟合对称受限自旋哈密顿量的高通量流程，并用蒙特卡罗方法在超胞中搜索 4,462 种已合成材料的磁序与有序温度。磁对称分析识别出 458 个交错磁候选（其中 18 个计算有序温度不低于室温），结合自旋轨道耦合能带计算还筛出 67 个室温以上磁性拓扑候选，并给出 NaMn3F10、ScCr6Ge6、NiAsS 等代表性实验目标。"
+    },
+    {
+      "id": "2612.32924",
+      "title": "Topological Edelstein effect of momentum space skyrmions",
+      "authors": "Junha Kang, Seung Hun Lee, Taekoo Oh",
+      "subjects": "cond-mat.mes-hall; cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "spintronics",
+        "topology",
+        "skyrmions"
+      ],
+      "url": "https://arxiv.org/abs/2612.32924",
+      "why_zh": "聚焦自旋轨道织构与拓扑输运响应，揭示 Bloch 波函数平庸时自旋织构自身如何主导拓扑化的 Edelstein 效应。",
+      "summary_zh": "作者证明即使底层 Bloch 波函数拓扑平庸，动量空间能带自旋织构的非平庸斯格明子拓扑仍能决定 Edelstein 效应的拓扑特征。在零温与恒定弛豫时间下，旋转弱电场在围绕动量空间斯格明子的足够小费米口袋上诱导出的自旋密度携带与自旋织构相同的斯格明子数（正负号取决于电子型或空穴型口袋），展示了独立于体边对应的拓扑自旋响应。"
+    },
+    {
+      "id": "2612.33054",
+      "title": "Non-Hermitian topology of quantum many-body feedback control",
+      "authors": "Junxuan Wen, Zongping Gong, Takahiro Sagawa",
+      "subjects": "cond-mat.mes-hall; cond-mat.stat-mech; quant-ph",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "topology",
+        "many-body"
+      ],
+      "url": "https://arxiv.org/abs/2612.33054",
+      "why_zh": "把非厄米点能隙拓扑推进到开放多体测量–反馈控制场景，直接衔接开放系统与多体拓扑两条主线。",
+      "summary_zh": "作者为具有强 U(1) 对称性的一维量子多体离散测量–反馈控制建立了点能隙拓扑框架，利用磁通插入下的谱绕数定义多体拓扑不变量并证明该定义必须依赖完整的反馈控制协议而非仅由量子通道决定。通过典型模型展示即便反馈哈密顿量不含显式粒子间相互作用，测量条件反馈仍能诱导出具非平庸拓扑的集体输运与弛豫动力学。"
+    },
+    {
+      "id": "2612.33131",
+      "title": "Symplectic Hatano-Nelson quasicrystal: $PT$ symmetry-breaking, localization, and entanglement phase transitions",
+      "authors": "Shenlin Wu, Longwen Zhou",
+      "subjects": "quant-ph; cond-mat.dis-nn; cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "entanglement",
+        "spintronics",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.33131",
+      "why_zh": "一次性串起非互易非厄米趋肤效应、自旋轨道耦合、PT 破缺、局域化与纠缠熵相变多个核心关切。",
+      "summary_zh": "作者提出准周期辛 Hatano–Nelson 模型并解析给出非互易性、无序与自旋轨道耦合竞争下的全部相边界。周期边界下系统在弱无序处发生 PT 破缺，PT 守恒与破缺区在不同无序强度下经历安德森局域化并伴随体积律/对数律到面积律的纠缠相变；开边界下趋肤局域化与安德森局域化竞争导致面积律到面积律的纠缠转变，相边界呈现次体积标度律。"
+    },
+    {
+      "id": "2612.34866",
+      "title": "Non-Hermitian Skin Effect and Scale-Free Localization in a Phase-Modulated Spin--Orbit Coupled Su--Schrieffer--Heeger Dissipative Chain",
+      "authors": "Avra Banerjee, Koustav Roy, Shreya Debnath, Saurabh Basu",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "spintronics",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.34866",
+      "why_zh": "Lindblad 开放量子链、自旋轨道耦合、非厄米趋肤效应与无标度局域化的直接交叉；与库中已有非互易 SOC-SSH 文献主题相近但推进到耗散相位调制与实时动力学。",
+      "summary_zh": "作者研究带局域增益/损耗规范相位与 AAH 相位调制的一维自旋轨道耦合 SSH 链 Lindblad 动力学，将单粒子阻尼矩阵映射为可调非互易胞内跃迁的广义二聚化准晶。复能谱、有限尺寸标度与协方差演化揭示了随准周期调制增强的绝缘体（边界趋肤模）–金属（点能隙塌缩）–无标度局域化混合态跨界，并在中心激发实时密度传播中给出直观动力学特征。"
+    },
+    {
+      "id": "2612.33012",
+      "title": "Braiding-resolved Exceptional Points and Phase Rigidity",
+      "authors": "Shang-En Xie, Peng Ye, Yao Zhou",
+      "subjects": "quant-ph; cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "topology",
+        "exceptional points"
+      ],
+      "url": "https://arxiv.org/abs/2612.33012",
+      "why_zh": "把非厄米例外点的全局本征值编织拓扑落地到局域可观测量（相位刚度临界指数），兼顾拓扑分类与实验可测性。",
+      "summary_zh": "针对单 Jordan 块例外点，作者利用 Puiseux 展开建立预测例外点附近相位刚度临界指数的统一框架，证明在局域全纯条件下这些指数由编织各循环的扭缠数（writhe）与循环间链环数（linking numbers）唯一决定。同一例外点的不同循环可具有不同临界指数，甚至平带也可仅凭链环数获得非零临界指数。"
+    },
+    {
+      "id": "2612.32994",
+      "title": "Symmetry-selective Floquet engineering of multiple band inversions in two dimensions",
+      "authors": "Sangmin Lee, Miyoung Kim, Philip Kim, Young-Kyun Kwon",
+      "subjects": "cond-mat.mes-hall; cond-mat.mtrl-sci; physics.optics",
+      "status": "new",
+      "tags": [
+        "Floquet",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.32994",
+      "why_zh": "将 Floquet 拓扑调控从单个狄拉克锥拓展到多能带反转的对称选择性编程，并有第一性原理材料体系支撑。",
+      "summary_zh": "作者以平衡态在三个 M 点含三重能带反转的五原子层单层 In2Te3 为平台，结合第一性原理 Floquet 计算展示离共振线偏振光可在保持 Floquet 时间反演对称的同时按振幅与偏振方位角单个、成对或依次消除能带反转，而圆偏振与椭圆偏振光则破缺时间反演对称并诱导 |C|=1,2,3 的陈相，从而用振幅、方位角与椭圆率三个光学参数编程拓扑类与不变量。"
+    },
+    {
+      "id": "2612.33558",
+      "title": "Maintaining time resource in criticality-enhanced quantum metrology by dissipation suppression with gain-loss balance",
+      "authors": "Qiu-Yi Chen, Zu-Jian Ying",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "non-Hermitian/open",
+        "sensing",
+        "quantum metrology"
+      ],
+      "url": "https://arxiv.org/abs/2612.33558",
+      "why_zh": "把非厄米/开放系统里的增益–损耗平衡直接用到临界增强量子计量，正好跨在开放系统与量子传感交汇处。",
+      "summary_zh": "作者求解一般二次玻色模的 Lindblad 主方程，证明临界增强量子计量中随时间二次增长的精度与量子费舍尔信息虽会被耗散指数衰减摧毁，但引入增益–损耗平衡可在长时演化中将其恢复为持续线性增长，增大增益甚至可取回二次标度，并给出饱和测量精度的最优方案。"
+    },
+    {
+      "id": "2612.33601",
+      "title": "Reciprocity bounds quantum sensing of local frequency shifts in passive networks",
+      "authors": "Juste Deuyekbe, Carolle Tchodimou, Philippe Djorwé, Serge Guy Nana Engo",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "sensing",
+        "quantum metrology",
+        "nonreciprocity"
+      ],
+      "url": "https://arxiv.org/abs/2612.33601",
+      "why_zh": "从信息论上界刻画互易性对无源网络量子传感的根本制约，连接非互易物理与量子传感/计量。",
+      "summary_zh": "作者为源与探测端口分离、目标热库不可直接访问的无源网络建立了局域频移传感的严格量子信息上界：一般无源网络上确界为 4Ep/g^2，而互易网络被严格压低至 4Ep/[g^2(1+sqrt(1-p))^2]。进一步揭示单占据源模与至多单入射光子约束共享更低互易前沿，且引入对目标暗的第二源模可在无需源模纠缠下通过量子噪声压缩逼近无约束互易前沿。"
+    },
+    {
+      "id": "2612.31492",
+      "title": "Symmetry Aware Neural Quantum States for the SU(2) Minimal BMN",
+      "authors": "Giuseppe Carleo, Joseph Dominicus Lap, J. M. Viana Parente Lopes, José Matos, Júlio Oliveira, João Penedones",
+      "subjects": "hep-th; cond-mat.dis-nn",
+      "status": "new",
+      "tags": [
+        "PINN/NNQS",
+        "many-body"
+      ],
+      "url": "https://arxiv.org/abs/2612.31492",
+      "why_zh": "Carleo 团队的神经网络量子态（NNQS）新作，展示如何把规范对称性与渐近解析结构硬编码进变分波函数。",
+      "summary_zh": "作者用神经网络量子态研究 SU(2) 极小 BMN 矩阵模型的基态与低能谱，通过不变迹算符基底精确嵌入对称性并引入受 WKB 启发的大场渐近包络，使局域能量标准差相对无约束高斯拟设降低近四个量级。结合降维后的 BPS 线性微分方程基准和自然激发态变分法，给出了高达 g=45 的基态观测量变分误差界及最低八个单态能级。"
+    },
+    {
+      "id": "2612.33916",
+      "title": "NextHAM-V2: Accurate and Symmetry-Exact Hamiltonian Learning for Quantum Responses across the Periodic Table",
+      "authors": "Xinyang Pan, Shi Yin, Zujian Dai, Lixin He",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "PINN/NNQS",
+        "spintronics",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.33916",
+      "why_zh": "物理信息等变架构直接服务于凝聚态电子结构与自旋/拓扑量子响应计算（Rashba 劈裂、本征自旋霍尔电导、贝里曲率）。",
+      "summary_zh": "作者提出物理信息 Transformer 模型 NextHAM-V2，将空间反演宇称嵌入局域坐标系 SO(2) 算符以实现严格 O(3) 等变，同时将角向耦合复杂度从 O(L^6) 降至 O(L^3)，并联合实空间与倒空间监督提升波函数保真度。在 68 种元素 3,000 个结构上将实空间哈密顿量误差较 V1 降低 46%（至 0.770 meV），将对称禁戒二阶光学响应伪信号压低四到五个量级，且无需微调即可准确捕捉 Rashba 劈裂、本征自旋霍尔电导与贝里曲率。"
+    }
+  ]
+}
