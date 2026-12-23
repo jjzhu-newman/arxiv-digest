@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-23",
+  "listing_label": "Wednesday, 23 December 2026",
+  "batch_note": "Wednesday, 23 December 2026 announcement, posted Tuesday afternoon Pacific time. New submissions: cond-mat 130, quant-ph 118, hep-th 67, math-ph 21, cs.LG 129, stat.ML 14. Cross-lists: cond-mat 63, quant-ph 36, hep-th 23, math-ph 55, cs.LG 118, stat.ML 15. Unique new+cross papers after deduplication: 667. Replacements excluded. Checked against 725 previously recommended IDs (0 overlaps).",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "new_counts": {
+    "cond-mat": 130,
+    "quant-ph": 118,
+    "hep-th": 67,
+    "math-ph": 21,
+    "cs.LG": 129,
+    "stat.ML": 14
+  },
+  "cross_counts": {
+    "cond-mat": 63,
+    "quant-ph": 36,
+    "hep-th": 23,
+    "math-ph": 55,
+    "cs.LG": 118,
+    "stat.ML": 15
+  },
+  "selected_count": 12,
+  "top_picks": [
+    "2612.36134",
+    "2612.36435",
+    "2612.36616"
+  ],
+  "zotero": {
+    "live_available": false,
+    "local_copy_checked": true,
+    "cache_count": 187,
+    "cache_vintage_note": "Zotero computer offline; compared a local library copy and the cached arXiv ID list by ID and title.",
+    "shortlist_exact_id_overlaps": [],
+    "shortlist_exact_title_overlaps": [],
+    "nearby_notes": [
+      {
+        "id": "2612.36134",
+        "nearby_title": "Generalized bulk–boundary correspondence in non-hermitian topolectrical circuits",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.37747",
+        "nearby_title": "Universal intrinsic spin hall effect",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.36435",
+      "title": "Nonrelativistic Magnetization from Static Local Rotation in Altermagnets",
+      "authors": "Yuuki Ogawa, Satoru Hayami",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.36435",
+      "why_zh": "直接讨论交错磁在无自旋轨道耦合时的新磁响应，把静态局域晶格转动和净磁化联系起来。",
+      "summary_zh": "作者预言静态内部晶格转动可以在没有自旋轨道耦合的交错磁中诱导净磁化。自旋点群分析指出起作用的是自旋电环偶极，适用于部分 d、g、i 波交错磁，包括线性压磁被禁戒的情形。四方 g 波模型表明磁化随转动线性变化并平行于 Néel 矢量。"
+    },
+    {
+      "id": "2612.36703",
+      "title": "Harmonic signatures of altermagnetic bond order in the planar Hall effect at a topological insulator--altermagnet interface",
+      "authors": "Juhi Singh, Narayan Mohanta",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "topological insulator"
+      ],
+      "url": "https://arxiv.org/abs/2612.36703",
+      "why_zh": "交错磁与拓扑绝缘体界面的输运指纹，可用来探测交错磁键序。",
+      "summary_zh": "以 Bi2Se3/RuO2(001) 为原型，B2g 键序与界面螺旋对称性破缺给出零场偏置，以及反铁磁界面没有的额外谐波。交错磁界面允许 n≡0 (mod 4) 且在键序反转下为奇的谐波。"
+    },
+    {
+      "id": "2612.35673",
+      "title": "Symmetry-dependent nonlinear optical response of altermagnetic superconductors",
+      "authors": "Debamalya Dutta, Sudeep Kumar Ghosh, Abhisek Samanta",
+      "subjects": "cond-mat.str-el",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "superconductivity"
+      ],
+      "url": "https://arxiv.org/abs/2612.35673",
+      "why_zh": "把交错磁的动量依赖自旋劈裂接到超导凝聚和非线性太赫兹响应上。",
+      "summary_zh": "比较 d_{x^2-y^2} 与 d_xy 交换场下的自旋单态 s 波超导。共振三次谐波中电荷密度涨落压过 Higgs 模，温度和交换场依赖可用来区分交错磁序对称性。"
+    },
+    {
+      "id": "2612.36268",
+      "title": "Altermagnetic Canalization of Light",
+      "authors": "Haiyu Meng, Jingming Wang, Huanhuan Yang, Zhengting Wu, Jianfeng Chen, Cheng-Wei Qiu, Yee Sin Ang",
+      "subjects": "physics.optics",
+      "status": "cross",
+      "tags": [
+        "altermagnetism",
+        "photonics"
+      ],
+      "url": "https://arxiv.org/abs/2612.36268",
+      "why_zh": "把交错磁对称性用到光子晶体的平带与螺旋度分辨导光上。",
+      "summary_zh": "交错磁陡–平坦带使相反螺旋度的光沿正交方向运河化。回旋磁 Lieb 光子晶体的全波模拟确认了这一现象，交叉条带读出可分辨激发源的位置与手性。"
+    },
+    {
+      "id": "2612.37747",
+      "title": "The Non-Abelian Quantum Geometry of the Intrinsic Spin Hall Effect",
+      "authors": "Diana Golovanova, Binghai Yan, Tobias Holder",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "spintronics",
+        "spin Hall"
+      ],
+      "url": "https://arxiv.org/abs/2612.37747",
+      "why_zh": "自旋霍尔效应与自旋流的量子几何表述，贴近自旋电子学和自旋轨道输运。",
+      "summary_zh": "从自旋位移矢量得到规范不变的守恒自旋流。电导公式通过自旋加权 Wilczek–Zee 联络显出非阿贝尔结构，适合第一性原理计算。"
+    },
+    {
+      "id": "2612.36134",
+      "title": "Generalized bulk-entanglement correspondence in non-Hermitian chiral moiré lattices",
+      "authors": "Guo-Qing Zhang, Shi-Hai Dong, Dan-Wei Zhang",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "non-Hermitian topology",
+        "entanglement"
+      ],
+      "url": "https://arxiv.org/abs/2612.36134",
+      "why_zh": "非厄米拓扑与纠缠的对应，同时涉及线能隙和点能隙。",
+      "summary_zh": "手性块绕数对决定双正交纠缠占据谱的零模对数，N_pairs = min(-W+, W-)。纠缠熵在线能隙相为面积律，在点能隙相为对数标度。"
+    },
+    {
+      "id": "2612.36717",
+      "title": "Dynamical transitions between scattering and bound states of magnons driven by complex interactions",
+      "authors": "Kun-Liang Zhang",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "non-Hermitian",
+        "magnon"
+      ],
+      "url": "https://arxiv.org/abs/2612.36717",
+      "why_zh": "非厄米自旋链中的磁振子动力学。",
+      "summary_zh": "复纵向相互作用虚部为正时偏向束缚磁振子，为负时偏向散射态。磁场梯度下，单磁振子与紧束缚对的不同布洛赫周期导致呼吸图案与紧凑对运动之间的过渡。"
+    },
+    {
+      "id": "2612.36223",
+      "title": "Perfect state transfer in PT-symmetric spin chains",
+      "authors": "Maxim Derevyagin, Emily Shteynberg, Adrian deCola, Adam M. Deinhardt, Max Meynig, Andrew Rittenberg",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "PT symmetry",
+        "non-Hermitian"
+      ],
+      "url": "https://arxiv.org/abs/2612.36223",
+      "why_zh": "PT 对称、非厄米自旋链上的完美态传输及其谱条件。",
+      "summary_zh": "完美态传输要求实且简单的谱。与厄米情形不同，相邻谱间隙可为 π/T 的奇数或偶数倍。作者给出逆谱存在判据，并构造若干具有完美态传输的 PT 对称链。"
+    },
+    {
+      "id": "2612.35604",
+      "title": "Theory of scaling laws for lazy training dynamics of neural quantum states",
+      "authors": "Tevž Lotrič, S. A. Parameswaran, Akshat Pandey",
+      "subjects": "cond-mat.dis-nn",
+      "status": "new",
+      "tags": [
+        "neural quantum states"
+      ],
+      "url": "https://arxiv.org/abs/2612.35604",
+      "why_zh": "神经网络量子态的训练动力学。",
+      "summary_zh": "在宽网络懒训练设定下，网络以训练时间的幂律收敛到基态，并以此可解参照描述神经网络如何学习量子基态。"
+    },
+    {
+      "id": "2612.36616",
+      "title": "Memory requirements and learning horizons in autoregressive neural quantum states",
+      "authors": "Dongheng Qian, Jing Wang",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "neural quantum states"
+      ],
+      "url": "https://arxiv.org/abs/2612.36616",
+      "why_zh": "分析自回归神经网络量子态何时因记忆不足、何时因训练传不远而失败。",
+      "summary_zh": "网络规模下界由割上的振幅与相位信息决定。循环网络有学习视界；跳跃连接可恢复可学习性，此后与下界同阶的记忆即可学会所研究的例子。"
+    },
+    {
+      "id": "2612.37092",
+      "title": "Hamiltonian-blind forecasting of quantum many-body observables with an in-context transformer propagator",
+      "authors": "Alessio Pecilli, Matteo Rosati",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "quantum machine learning"
+      ],
+      "url": "https://arxiv.org/abs/2612.37092",
+      "why_zh": "用机器学习预测量子多体动力学，覆盖哈密顿量未知的情形和未知耗散的开放系统。",
+      "summary_zh": "HaBICoP 用上下文中的期望值预测未知哈密顿量下的多体动力学。在十比特随机图横场伊辛模型上，单比特期望误差低于 50% 可维持 12–42 步，动态模态分解只有 4–5 步。"
+    },
+    {
+      "id": "2612.35974",
+      "title": "Quantum spin squeezing and signal amplification with a single spin qudit",
+      "authors": "Benjamin Wilhelm, Anders Kringhøj, Martin Nurizzo, Rocky Y. Su, Arjen Vaartjes, Danielle Holmes, Mark R. van Blenkenstein, Xi Yu, Kai-Syang Hsu, Alexander M. Jakob, Fay E. Hudson, Kohei M. Itoh, Andrew S. Dzurak, David N. Jamieson, Andrea Morello",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "quantum sensing",
+        "spin squeezing"
+      ],
+      "url": "https://arxiv.org/abs/2612.35974",
+      "why_zh": "单粒子自旋压缩与磁信号放大，属于量子传感和计量。",
+      "summary_zh": "在硅中单个 123Sb 核上用核电共振实现两轴反向扭曲。投影噪声低于标准量子极限 6.6(3) dB，时间反演协议中磁信号放大最高 6.1(4) dB。"
+    }
+  ]
+}
