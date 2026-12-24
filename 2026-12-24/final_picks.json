@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-24",
+  "listing_label": "Thursday, 24 December 2026",
+  "batch_note": "Thursday, 24 December 2026 announcement, posted Wednesday afternoon Pacific time. New submissions: cond-mat 146, quant-ph 100, hep-th 52, math-ph 13, cs.LG 131, stat.ML 14. Cross-lists: cond-mat 45, quant-ph 19, hep-th 35, math-ph 43, cs.LG 111, stat.ML 18. Unique new+cross papers after deduplication: 615. Replacements excluded. Checked against 737 previously recommended IDs (0 overlaps).",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "new_counts": {
+    "cond-mat": 146,
+    "quant-ph": 100,
+    "hep-th": 52,
+    "math-ph": 13,
+    "cs.LG": 131,
+    "stat.ML": 14
+  },
+  "cross_counts": {
+    "cond-mat": 45,
+    "quant-ph": 19,
+    "hep-th": 35,
+    "math-ph": 43,
+    "cs.LG": 111,
+    "stat.ML": 18
+  },
+  "selected_count": 12,
+  "top_picks": [
+    "2612.38208",
+    "2612.37974",
+    "2612.38471"
+  ],
+  "zotero": {
+    "live_available": false,
+    "local_copy_checked": true,
+    "cache_count": 187,
+    "cache_vintage_note": "Zotero computer offline; compared a local library copy and the cached arXiv ID list by ID and title.",
+    "shortlist_exact_id_overlaps": [],
+    "shortlist_exact_title_overlaps": [],
+    "nearby_notes": [
+      {
+        "id": "2612.38208",
+        "nearby_title": "Topological altermagnetic josephson junctions",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.38471",
+        "nearby_title": "Magnon orbital nernst effect in altermagnets",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.37806",
+        "nearby_title": "Quantum anomaly, non-hermitian skin effects, and entanglement entropy in open systems",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.38208",
+      "title": "From quadrupole topology to magnetic octupoles in altermagnets",
+      "authors": "Lucas L. Lage, Ramon Cardias, Tatiana G. Rappoport",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "higher-order topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.38208",
+      "why_zh": "交错磁与高阶拓扑的结合，关心无净磁化时的自旋选择角态和铰链态。",
+      "summary_zh": "构造 BBH 四极绝缘体的交错磁推广。边界取向选择边缘自旋极化，边缘拓扑可以在不关闭体能隙时改变。实空间 Resta 计算给出有限磁八极矩，并用来定性解释单层 Mn2F2 的角自旋图案。"
+    },
+    {
+      "id": "2612.38471",
+      "title": "Spin-wave-driven skyrmions in $d$-wave altermagnets",
+      "authors": "Minghao Cong, Nicolai Timon Bechler, Jilei Chen, Haiming Yu, Sai Li, Jan Masell, Weisheng Zhao",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Disordered Systems and Neural Networks (cond-mat.dis-nn); Materials Science (cond-mat.mtrl-sci); Other Condensed Matter (cond-mat.other)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "skyrmion",
+        "spintronics"
+      ],
+      "url": "https://arxiv.org/abs/2612.38471",
+      "why_zh": "直接讨论 d 波交错磁中自旋波驱动的斯格明子动力学。",
+      "summary_zh": "各向异性磁刚度使两套子晶格磁振子的散射截面和衰减长度不同，动量传递不平衡导致斯格明子横向运动。偏转角随距离线性变化，并可在补偿点变号。"
+    },
+    {
+      "id": "2612.39075",
+      "title": "Nonlinear Competition between Ferromagnetic and Altermagnetic orders in Itinerant Multiorbital Systems",
+      "authors": "Yu-Li Lee, Yu-Wen Lee",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el); Other Condensed Matter (cond-mat.other)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "magnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.39075",
+      "why_zh": "讨论巡游多轨道体系里铁磁序与交错磁序的竞争和共存。",
+      "summary_zh": "四次项金兹堡–朗道理论表明，混合四次耦合决定两种序互斥还是共存，以及双临界或四临界结构。二次响应判据不足以确定热力学稳定磁相。"
+    },
+    {
+      "id": "2612.37788",
+      "title": "GMTQC: A unified theory of magnetic band topology in Spin Space Groups",
+      "authors": "Sheng Zhang, Hongming Weng, Zhong Fang, Zhijun Wang",
+      "subjects": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "spin space group",
+        "magnetic topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.37788",
+      "why_zh": "自旋空间群是描述交错磁等磁有序的对称性框架，这篇给出其中的磁性拓扑分类。",
+      "summary_zh": "为全部 183,498 个自旋空间群建立能带表示和对称性指标，识别 63,998 个非平庸指标群，以及磁空间群指标看不到的稳定拓扑。"
+    },
+    {
+      "id": "2612.37974",
+      "title": "Dynamical Imprints of Topology and Fermi Points on Bulk Entanglement Spectra",
+      "authors": "Yuta Nakatsu, Shion Yamashika, Ryogo Hara, Shimpei Endo",
+      "subjects": "Statistical Mechanics (cond-mat.stat-mech); Quantum Gases (cond-mat.quant-gas); Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "entanglement",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.37974",
+      "why_zh": "把能带拓扑和量子淬火后的体纠缠谱联系起来。",
+      "summary_zh": "导出体纠缠谱密度的渐近式。绝缘初态跨拓扑相边界的淬火会使体谱无能隙；金属初态则不论拓扑如何都无能隙。"
+    },
+    {
+      "id": "2612.37801",
+      "title": "Symmetry-protected multipartite entanglement detects SPTs",
+      "authors": "Michele Del Zotto, Abhijit Gadde, Pavel Putrov, Rajath Radhakrishnan",
+      "subjects": "High Energy Physics - Theory (hep-th); Strongly Correlated Electrons (cond-mat.str-el); Mathematical Physics (math-ph); Quantum Algebra (math.QA); Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "entanglement",
+        "SPT"
+      ],
+      "url": "https://arxiv.org/abs/2612.37801",
+      "why_zh": "用对称保护的真多体纠缠刻画对称保护拓扑相。",
+      "summary_zh": "用带与不带对称性插入的 replica 多重不变量之比检测这种纠缠。对 1+1 维有限群 SPT，三体信号再现红外可逆 TQFT 配分函数，并完全确定该相。"
+    },
+    {
+      "id": "2612.37806",
+      "title": "Tensor-Network Balanced Truncation for Open Quantum Dynamics",
+      "authors": "Huanhai Zhou, Bo-Rui Jin, Jin-Guo Liu",
+      "subjects": "Quantum Physics (quant-ph); Strongly Correlated Electrons (cond-mat.str-el); Chemical Physics (physics.chem-ph); Computational Physics (physics.comp-ph)",
+      "status": "new",
+      "tags": [
+        "open quantum systems",
+        "tensor networks"
+      ],
+      "url": "https://arxiv.org/abs/2612.37806",
+      "why_zh": "面向开放量子系统的长时间、非马尔可夫模拟。",
+      "summary_zh": "提出按未来观测量影响保留状态的张量网络平衡截断。代价最多降低约 1e4 倍，并在不拟合参数的情况下再现捕光复合物 2 的室温二维电子光谱。"
+    },
+    {
+      "id": "2612.38886",
+      "title": "Josephson dynamics of Bose--Einstein condensates in two-dimensional PT-symmetric dual-core traps",
+      "authors": "Akbar M. Shermakhmatov, Sherzod R. Otajonov, Fatkhulla Kh. Abdullaev",
+      "subjects": "Quantum Gases (cond-mat.quant-gas); Pattern Formation and Solitons (nlin.PS)",
+      "status": "new",
+      "tags": [
+        "PT symmetry",
+        "non-Hermitian",
+        "BEC"
+      ],
+      "url": "https://arxiv.org/abs/2612.38886",
+      "why_zh": "二维 PT 对称、增益与损耗平衡的双核阱中的约瑟夫森动力学。",
+      "summary_zh": "研究均匀凝聚和量子液滴的约瑟夫森振荡。增大增益–损耗强度可明显降低液滴振荡频率，并区分规则振荡开始与增益核中的动力学局域化。"
+    },
+    {
+      "id": "2612.39514",
+      "title": "Realization of a Hofstadter Lattice with Counterpropagating Topological Edge States in Laser-Written Optical Waveguide Arrays",
+      "authors": "Trideb Shit, Sebabrata Mukherjee",
+      "subjects": "Optics (physics.optics); Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "status": "cross",
+      "tags": [
+        "Floquet",
+        "Hofstadter",
+        "topological edge states"
+      ],
+      "url": "https://arxiv.org/abs/2612.39514",
+      "why_zh": "波导阵列中的 Floquet 霍夫施塔特晶格，并观察反向传播的拓扑边缘态。",
+      "summary_zh": "在激光直写方格波导中实现每原胞 π/2 的合成磁通。相位可调输入态可调节两个准能隙中反向传播拓扑边缘态的相对激发并成像。"
+    },
+    {
+      "id": "2612.39636",
+      "title": "Lossless Sequential Readout of Quantum Sensors",
+      "authors": "Francis J. Headley, Albert Cabot",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.39636",
+      "why_zh": "讨论量子传感器顺序读出辅助比特时如何不丢失参数信息。",
+      "summary_zh": "信息损失等于条件 Berry 联络方差的四倍。给出补偿算符和两个自适应协议，在参考参数处饱和全局量子 Fisher 信息。"
+    },
+    {
+      "id": "2612.39327",
+      "title": "Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor",
+      "authors": "Filip Wudarski, Lorenzo Moro, Evan Philip, Shaheen Acheche, Antonio Sannia, Roberta Zambrini, Antonio A. Gentile, Davide Venturelli",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum machine learning",
+        "reservoir computing"
+      ],
+      "url": "https://arxiv.org/abs/2612.39327",
+      "why_zh": "里德堡处理器上的混合量子–经典储备池计算，直接处理测量次数。",
+      "summary_zh": "离散傅里叶变换特征比期望值特征预测更短，但每个时间步只需数十到一千次测量。在 Pasqal 八原子寄存器上完成训练和自主预测。"
+    },
+    {
+      "id": "2612.38473",
+      "title": "Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks",
+      "authors": "Xin Li, Yunyang Li, Zhihong Jeff Xia",
+      "subjects": "Machine Learning (cs.LG); Artificial Intelligence (cs.AI); Neural and Evolutionary Computing (cs.NE)",
+      "status": "new",
+      "tags": [
+        "PINN"
+      ],
+      "url": "https://arxiv.org/abs/2612.38473",
+      "why_zh": "物理信息神经网络如何按方程残差选择特征。",
+      "summary_zh": "用 PDE 残差同时选择特征族、位置和尺度。有理波相对 L2 误差低于 1e-6，并区分字典本身与残差引导构造的作用。"
+    }
+  ]
+}
