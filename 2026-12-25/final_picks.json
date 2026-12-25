@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-25",
+  "listing_label": "Friday, 25 December 2026",
+  "batch_note": "Friday, 25 December 2026 announcement, posted Thursday afternoon Pacific time. New submissions: cond-mat 96, quant-ph 87, hep-th 49, math-ph 8, cs.LG 97, stat.ML 10. Cross-lists: cond-mat 31, quant-ph 21, hep-th 31, math-ph 38, cs.LG 80, stat.ML 11. Unique new+cross papers after deduplication: 487. Replacements excluded. Checked against 749 previously recommended IDs (0 overlaps).",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "new_counts": {
+    "cond-mat": 96,
+    "quant-ph": 87,
+    "hep-th": 49,
+    "math-ph": 8,
+    "cs.LG": 97,
+    "stat.ML": 10
+  },
+  "cross_counts": {
+    "cond-mat": 31,
+    "quant-ph": 21,
+    "hep-th": 31,
+    "math-ph": 38,
+    "cs.LG": 80,
+    "stat.ML": 11
+  },
+  "selected_count": 12,
+  "top_picks": [
+    "2612.41159",
+    "2612.40288",
+    "2612.40303"
+  ],
+  "zotero": {
+    "live_available": false,
+    "local_copy_checked": true,
+    "cache_count": 187,
+    "cache_vintage_note": "Zotero computer offline; compared a local library copy and the cached arXiv ID list by ID and title.",
+    "shortlist_exact_id_overlaps": [],
+    "shortlist_exact_title_overlaps": [],
+    "nearby_notes": [
+      {
+        "id": "2612.41159",
+        "nearby_title": "Topological altermagnetic josephson junctions",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.39802",
+        "nearby_title": "Floquet fractional chern insulators",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "id": "2612.41417",
+        "nearby_title": "Entanglement detection via quantum fisher information",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.41159",
+      "title": "Ubiquitous domain-wall magnetization in altermagnets",
+      "authors": "Jannik Gondolf, Mercè Roig, Andreas Kreisel, Daniel F. Agterberg, Brian M. Andersen",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el) ; Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "domain wall"
+      ],
+      "url": "https://arxiv.org/abs/2612.41159",
+      "why_zh": "直接讨论交错磁畴壁上的净磁矩，关系到如何探测和控制交错磁畴。",
+      "summary_zh": "d 波交错磁畴壁局域破坏补偿对称性，普遍带有净磁矩。(100) 壁上的磁矩来自与奈尔矢量梯度的非相对论耦合；(110) 壁上的磁矩垂直于转动平面，来自相对论效应。"
+    },
+    {
+      "id": "2612.40288",
+      "title": "Symmetry lowering controls the Kerr response in altermagnetic V$_{1/3}$NbS$_2$",
+      "authors": "Shannon S. Fender, Dingbin Huang, Matthias D. Frontzek, Joseph Orenstein, D. Kwabena Bediako, James G. Analytis, Ariana Ray",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el) ; Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "Kerr response"
+      ],
+      "url": "https://arxiv.org/abs/2612.40288",
+      "why_zh": "交错磁的磁光响应如何被局域对称性调控，属于交错磁自旋电子学和拓扑响应。",
+      "summary_zh": "V1/3NbS2 中局域对称性破缺改写交错磁电子结构，产生空间变化的磁光响应，局部克尔衬度可以相反。结构不均匀成为调控交错磁行为的自由度。"
+    },
+    {
+      "id": "2612.40403",
+      "title": "Fractional-power magnon damping in altermagnetic Fermi liquids",
+      "authors": "Kosuke Nogaki",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "magnon damping"
+      ],
+      "url": "https://arxiv.org/abs/2612.40403",
+      "why_zh": "交错磁费米液体中的磁振子阻尼，属于交错磁自旋动力学。",
+      "summary_zh": "费米面与节点面交点附近，磁振子衰变成自旋翻转粒子–空穴对。若点节点为 ℓ 重且 ℓ>2，线宽按 q^(1+2/ℓ) 变化。对 CrSb 的估计指出更利于观察的费米口袋条件。"
+    },
+    {
+      "id": "2612.40724",
+      "title": "Spin waves, spin-lattice coupling and chirality in altermagnetic MnTe",
+      "authors": "Garima, Thomas P. Devereaux, Rudi Hackl, Daniel Jost, Sonia Deswal, Myrsini Kaitatzi, Eder G. Lomeli, Klára Uhlířová, Helena Reichlová, Jochen Geck, Bernd Büchner, Thomas U. Böhm",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "spin waves"
+      ],
+      "url": "https://arxiv.org/abs/2612.40724",
+      "why_zh": "用偏振拉曼直接看交错磁 MnTe 的自旋波、自旋–晶格耦合和手性激发。",
+      "summary_zh": "α-MnTe 在奈尔温度以下出现磁振子和耦合的磁振子–声子激发。弱反对称 A2g 分量指示手性激发；额外激发被解释为晶格振动调制的单离子各向异性。"
+    },
+    {
+      "id": "2612.40303",
+      "title": "Orientation-selective helical edge states in a $\\mathcal{PT}$-symmetric antiferromagnet with hidden $d$-wave spin polarization",
+      "authors": "Lizhou Liu, Cheng-Ming Miao, Ying-Tao Zhang, Qing-Feng Sun",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "status": "new",
+      "tags": [
+        "PT symmetry",
+        "helical edge",
+        "hidden d-wave spin polarization"
+      ],
+      "url": "https://arxiv.org/abs/2612.40303",
+      "why_zh": "PT 对称反铁磁中的隐藏 d 波自旋极化与取向选择的螺旋边缘态，靠近 PT 对称拓扑和交错磁式自旋极化。",
+      "summary_zh": "两层狄拉克半金属构成的 PT 对称反铁磁双层进入量子自旋霍尔相。面内 d 波交错交换场使螺旋边缘态只在一个边界取向上保持无能隙，转动面内奈尔矢量可切换优先输运方向。"
+    },
+    {
+      "id": "2612.40307",
+      "title": "Fractal geometries of matter-wave interference in driven atomic collisions",
+      "authors": "Yuqi Liu, Tongkang Wang, Zeyuan Wang, Wenlan Chen, Zhendong zhang, Jiazhong Hu",
+      "subjects": "Atomic Physics (physics.atom-ph) ; Quantum Gases (cond-mat.quant-gas); Atomic and Molecular Clusters (physics.atm-clus)",
+      "status": "cross",
+      "tags": [
+        "Floquet",
+        "non-Hermitian",
+        "driven collisions"
+      ],
+      "url": "https://arxiv.org/abs/2612.40307",
+      "why_zh": "周期驱动把干涉零点和 Floquet 共振组织成分形，并被定位为研究非厄米 Floquet 体系的平台。",
+      "summary_zh": "正弦调制通过量子干涉产生两种分形：干涉零点与 Floquet 共振的层级盒计数维数为 3/2，交叉形成维数 4/3 的嵌套集。铯玻色–爱因斯坦凝聚的损耗谱实验映射了这一网络。"
+    },
+    {
+      "id": "2612.40480",
+      "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding",
+      "authors": "Wencheng Zhao, Jiajun Ren, Wei-Hai Fang",
+      "subjects": "Chemical Physics (physics.chem-ph) ; Quantum Physics (quant-ph)",
+      "status": "cross",
+      "tags": [
+        "open quantum systems",
+        "non-Markovian",
+        "quantum algorithm"
+      ],
+      "url": "https://arxiv.org/abs/2612.40480",
+      "why_zh": "面向非马尔可夫开放量子动力学的模拟方法，属于开放系统。",
+      "summary_zh": "赝模嵌入结合 Stinespring 扩张，把环境表示为耦合阻尼振子，并在不做后选择的情况下传播扩大体系的林德布拉德动力学。自旋–玻色模型和吡嗪非绝热动力学与参考结果相符。"
+    },
+    {
+      "id": "2612.39802",
+      "title": "Exact matrix product states for fractional Chern insulators in ideal bands",
+      "authors": "Carolina Paiva, Andreas Feuerpfeil, Benoit Estienne, Raquel Queiroz, Ronny Thomale, Roni Ilan, Nicolas Regnault, Valentin Crépel",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "status": "new",
+      "tags": [
+        "fractional Chern insulator",
+        "entanglement",
+        "matrix product state"
+      ],
+      "url": "https://arxiv.org/abs/2612.39802",
+      "why_zh": "理想陈带中分数量子陈绝缘体的精确矩阵乘积态，并讨论量子几何如何影响轨道纠缠谱。",
+      "summary_zh": "为陈数 1 理想带中的共形场论模型态导出环面和无限圆柱上的精确矩阵乘积态。Laughlin 态的轨道纠缠谱近似为最低朗道能级谱的折叠，纠缠熵依赖轨道切割在磁原胞中的位置。"
+    },
+    {
+      "id": "2612.41417",
+      "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+      "authors": "Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el) ; Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "entanglement",
+        "quantum Fisher information",
+        "Goldstone modes"
+      ],
+      "url": "https://arxiv.org/abs/2612.41417",
+      "why_zh": "用量子 Fisher 信息作为多体纠缠见证，并把它和连续对称破缺的低能激发联系起来。",
+      "summary_zh": "导出连续对称破缺基态中量子 Fisher 信息的严格下界，并直接联系 Goldstone 模色散。在反铁磁海森堡模型和团簇近藤模型上说明如何寻找使归一化量子 Fisher 信息最大的局域观测量。"
+    },
+    {
+      "id": "2612.40655",
+      "title": "Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics",
+      "authors": "Shruti Aggarwal, R. K. Agrawal, S. Indu",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum machine learning",
+        "entanglement",
+        "randomized measurements"
+      ],
+      "url": "https://arxiv.org/abs/2612.40655",
+      "why_zh": "用神经网络从随机测量统计预测纠缠，交叉了量子机器学习与纠缠量化。",
+      "summary_zh": "神经网络学习部分转置矩与 concurrence 之间的映射，测量次数随子系统尺寸线性增长，不必做完整态重构。该方法可预测两体和真正的多体纠缠，包括矩判据探测不到的区域。"
+    },
+    {
+      "id": "2612.40336",
+      "title": "Transfer-learning-enhanced denoising for open-field interference suppression with Rydberg sensors",
+      "authors": "Zongkai Liu, Huizhen Wang, Qiming Ren, Yanjie Tong, Yijie Zhang, Ruohao Zhi, Jiayi Yang, Shuaiyang Zhang, Yongxin Lv, Geng Wang, Runze Liu, Xinyi Jiang, Wenguang Yang, Junyao Xie, Hao Zhang, Liantuan Xiao, Suotang Jia, Lijie Zhang",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum sensing",
+        "Rydberg radar",
+        "transfer learning"
+      ],
+      "url": "https://arxiv.org/abs/2612.40336",
+      "why_zh": "里德堡原子微波传感器用于宽带雷达接收，并用迁移学习抑制开放场干扰。",
+      "summary_zh": "迁移学习增强的自监督去噪抑制开放场中的噪声、多径杂波和宽带干扰。小数据双音场景超过小波、卡尔曼和一万次平均；多径畸变信号的平均信噪比从 7.84 dB 提高到 11.30 dB。"
+    },
+    {
+      "id": "2612.40019",
+      "title": "Room Temperature Multiphoton Optically Detected Magnetic Resonance and Double Quantum Enhanced Sensing with V$_{\\rm 2}$ Silicon Vacancies in Isotopically Purified 4H-SiC",
+      "authors": "David A. Fehr, Samuel G. Carter, Rachael L. Myers-Ward, Andrew P. Purdy, Michael E. Flatté",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum sensing",
+        "silicon vacancy",
+        "Floquet"
+      ],
+      "url": "https://arxiv.org/abs/2612.40019",
+      "why_zh": "碳化硅硅空位是固态量子传感平台，这篇给出室温多光子磁共振和双量子灵敏度增强。",
+      "summary_zh": "同位素纯化 4H-SiC 中 V2 硅空位的室温光探测磁共振显示多光子和多量子跃迁。Floquet–Schrieffer–Wolff 变换给出多光子有效哈密顿量；室温双量子灵敏度至少提高 32%。"
+    }
+  ]
+}
