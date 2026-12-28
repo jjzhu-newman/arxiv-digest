@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-28",
+  "listing_label": "Friday, 25 December 2026",
+  "arxiv_listing_date": null,
+  "listing_status": "not_yet_announced",
+  "reason_zh": "圣诞假期顺延：周五 2026-12-25 不发公告。美东周四 12/24 14:00 至周一 12/28 14:00 之间的稿件，改在美东周一 12/28 20:00（上海时间周二 12/29 09:00）公布。当前各分类新列表仍为 Friday, 25 December 2026，与 12/25 摘要同一批，今日不重复精选。",
+  "next_announcement_et": "2026-12-28 20:00 EST",
+  "next_announcement_shanghai": "2026-12-29 09:00 Asia/Shanghai",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "new_counts": {
+    "cond-mat": 96,
+    "quant-ph": 87,
+    "hep-th": 49,
+    "math-ph": 8,
+    "cs.LG": 97,
+    "stat.ML": 10,
+    "note": "counts reflect still-showing Friday, 25 December 2026 listings; not a Monday 12/28 batch"
+  },
+  "selected_count": 0,
+  "top_picks": [],
+  "zotero": {
+    "checked": false,
+    "note": "skipped — no new picks to check"
+  },
+  "picks": [],
+  "holiday": "Christmas, Friday 2026-12-25",
+  "prior_digest_date": "2026-12-25"
+}
