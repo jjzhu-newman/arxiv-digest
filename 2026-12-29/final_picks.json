@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-29",
+  "listing_label": "Tuesday, 29 December 2026 (Christmas-deferred batch; category new pages still displayed Friday, 25 December 2026)",
+  "batch_note": "Holiday-deferred announcement scheduled for Monday 28 December 2026 20:00 ET. Papers are publicly retrievable and OAI datestamps are 2026-12-29, while category /new pages still show Friday, 25 December 2026. Screened public metadata for new papers with ids after the Friday batch and absent from those Friday lists. Replacements excluded. About 984 records in the scanned category sets.",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "selected_count": 13,
+  "top_picks": [
+    "2612.44015",
+    "2612.42638",
+    "2612.43304"
+  ],
+  "zotero": {
+    "live_available": false,
+    "local_copy_checked": true,
+    "shortlist_exact_id_overlaps": [],
+    "shortlist_exact_title_overlaps": [],
+    "nearby_notes": [
+      {
+        "nearby_title": "Chiral magnons in altermagnetic RuO2",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "nearby_title": "Non-hermitian bulk-boundary correspondence and auxiliary generalized brillouin zone theory",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "nearby_title": "Exceptional-point sensors offer no fundamental signal-to-noise ratio enhancement",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.44015",
+      "title": "Intercalant-Induced Altermagnetism and Kagome Modulation in Transition Metal Dichalcogenide Fe$_{1/4}$NbSe$_2$",
+      "authors": "Avinash Sah, Bingjun Shi, Cheng Zhang, Manoj Gadtoula, Clayton Conner, Narendirakumar Narayanan, Hoyeon Jeon, An-Ping Li, Zheng Gai, Steven Kelley, Dilan M. Gamachchi, Indeewari M. Karunarathne, Halyna Hodovanets, Hyunsoo Kim, Jacob Cook, Pavlo Sukhachov, Andrew C. Meng, Tom Heitmann, Yew San Hor, Guang Bian",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.44015",
+      "why_zh": "插层实验与理论确认 Fe1/4NbSe2 的有效笼目调制，并给出 g 波交错磁的自旋劈裂。",
+      "summary_zh": "插层超晶格重构出有效笼目网络。磁性和中子衍射给出 145 K 以下的 A 型反铁磁序，计算显示 g 波交错磁的动量依赖自旋劈裂。"
+    },
+    {
+      "id": "2612.42638",
+      "title": "Large chiral magnon splitting and exchange-driven thermal spin transport in the insulating altermagnet CsCr$_2$S$_2$O",
+      "authors": "Nafise Rezaei, Alireza Qaiumzadeh, Artem R. Oganov, Mojtaba Alaei",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.42638",
+      "why_zh": "绝缘 d 波交错磁中的大手性磁振子劈裂和交换驱动热自旋输运。",
+      "summary_zh": "直线与弯折配体桥的交换对比，在无自旋轨道耦合时劈裂相反手性磁振子，劈裂约 30 meV。温度梯度方向决定响应是自旋能斯特还是自旋塞贝克。"
+    },
+    {
+      "id": "2612.42280",
+      "title": "Intrinsic d-wave altermagnetism in predicted square-lattice MF4 (M = V, Cr, Fe) monolayers",
+      "authors": "Feilong Wang, Guowen Jiang, Hong-Gang Luo, Jize Zhao, Fawei Zheng",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.42280",
+      "why_zh": "预言方形晶格 MF4 单层是本征 d 波交错磁。",
+      "summary_zh": "结构搜索和第一性原理计算给出 V、Cr、Fe 的四方氟化物单层。CrF4 的非相对论自旋劈裂达 103.8 meV。"
+    },
+    {
+      "id": "2612.42135",
+      "title": "All-electrical spin relaxation in d-wave altermagnet quantum dot",
+      "authors": "G. S. Diniz, E. Vernek",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.42135",
+      "why_zh": "d 波交错磁量子点中可用栅压控制自旋弛豫。",
+      "summary_zh": "椭圆约束破坏 C4z T 对称性并产生自旋劈裂。弛豫速率可由约束长度和量子点取向调节，无需外磁场。"
+    },
+    {
+      "id": "2612.44871",
+      "title": "Dual electrodynamics of altermagnetic vortices",
+      "authors": "Ji Zou",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.44871",
+      "why_zh": "易面 d 波交错磁涡旋的对偶电动力学。",
+      "summary_zh": "涡旋绕数对应偶电场荷，面外净自旋对应偶磁通。交错磁的磁电耦合进入非线性本构关系。"
+    },
+    {
+      "id": "2612.41862",
+      "title": "Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy",
+      "authors": "Tao Xia, Jijie Zou, Qiangqiang Gu",
+      "subjects": "cond-mat.mtrl-sci",
+      "status": "new",
+      "tags": [
+        "machine learning + magnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.41862",
+      "why_zh": "等变神经哈密顿量覆盖磁性对称性层级，并用于交错磁 MnTe。",
+      "summary_zh": "DeePTB-Spin 的非相对论分支保持独立自旋旋转等变。千原子基准达到毫电子伏精度，并处理 MnTe 中的畴壁和磁涡旋。"
+    },
+    {
+      "id": "2612.43304",
+      "title": "Reflection Gain and the Breakdown of the One-Dimensional Generalized Brillouin Zone",
+      "authors": "Zeqi Xu, Jiangping Hu, Zhesen Yang",
+      "subjects": "cond-mat.mes-hall",
+      "status": "new",
+      "tags": [
+        "non-Hermitian topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.43304",
+      "why_zh": "反射增益解释一维广义布里渊区趋向二维时的失效。",
+      "summary_zh": "条带端部可以放大反射波。有限尺寸修正给出准确能谱，交叉长度可随宽度平方增长。"
+    },
+    {
+      "id": "2612.44464",
+      "title": "A Biorthogonal Formalism for Non-Hermitian Green's Functions: Analytic Continuation and Impurity Perturbation",
+      "authors": "Yongxu Fu",
+      "subjects": "quant-ph cond-mat.other",
+      "status": "new",
+      "tags": [
+        "non-Hermitian"
+      ],
+      "url": "https://arxiv.org/abs/2612.44464",
+      "why_zh": "非厄米格林函数的双正交表述。",
+      "summary_zh": "给出松原、推迟和超前格林函数的双正交谱表示，并以 Hatano-Nelson 模型讨论解析延拓和杂质局域态密度。"
+    },
+    {
+      "id": "2612.44482",
+      "title": "Quantum Stroboscopic Sensing with Postselection at an Exceptional Point",
+      "authors": "Banashree Baishya, Sangkha Borah, Bijita Sarma",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "exceptional point + sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.44482",
+      "why_zh": "例外点上的频闪传感通过后选择提高量子 Fisher 信息的时间标度。",
+      "summary_zh": "有限线路的动力学响应保持解析。后选择量子 Fisher 信息随询问时间四次方增长，而幺正传感器为二次方。"
+    },
+    {
+      "id": "2612.43773",
+      "title": "Floquet-Engineered Pseudo-Spins Protected by Space-Time Symmetries",
+      "authors": "Foster Sabatino, Franco Nori, Alexander B. Khanikaev",
+      "subjects": "cond-mat.mtrl-sci quant-ph",
+      "status": "new",
+      "tags": [
+        "Floquet"
+      ],
+      "url": "https://arxiv.org/abs/2612.43773",
+      "why_zh": "Floquet 工程产生受时空对称性保护的赝自旋。",
+      "summary_zh": "一维晶格上的周期调制给出合成时空对称性，并作为赝自旋生成元。"
+    },
+    {
+      "id": "2612.44295",
+      "title": "AC frequencies Sensing with Floquet Zero and $π$ Modes",
+      "authors": "Hai-Tao Ding, Leong-Chuan Kwek",
+      "subjects": "quant-ph",
+      "status": "new",
+      "tags": [
+        "Floquet + sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.44295",
+      "why_zh": "用 Floquet 零模和 π 模做交流频率传感。",
+      "summary_zh": "正负频分量的干涉控制边界传感精度。相位旋转对称性保护零模与 π 模的准能量间距。"
+    },
+    {
+      "id": "2612.44597",
+      "title": "Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training",
+      "authors": "Kevin von Bargen",
+      "subjects": "cs.LG cs.NA math.NA",
+      "status": "new",
+      "tags": [
+        "PINN"
+      ],
+      "url": "https://arxiv.org/abs/2612.44597",
+      "why_zh": "物理信息神经网络拟牛顿阶段的配点设计。",
+      "summary_zh": "SLED 根据预训练参数构造固定配点，把 Sobol 点输运到均匀密度与残差雅可比 Christoffel 函数的混合。"
+    },
+    {
+      "id": "2612.44682",
+      "title": "High Chern numbers from gapped nodal loops in magnetic semiconductor quantum wells",
+      "authors": "Tomasz Dietl, Cezary Śliwa, Ignacy W. Chrzanowski",
+      "subjects": "cond-mat.mes-hall cond-mat.dis-nn",
+      "status": "new",
+      "tags": [
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.44682",
+      "why_zh": "磁性掺杂 HgTe 量子阱中的高陈数量子反常霍尔相。",
+      "summary_zh": "节点环上的能隙使陈数可额外增加 2，计算得到 C=0,1,3,5，其中 C=3 相较稳健。"
+    }
+  ]
+}
