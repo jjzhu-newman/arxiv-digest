@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-30",
+  "listing_label": "Wednesday, 30 December 2026",
+  "batch_note": "Regular announcement. Category new pages show Wednesday, 30 December 2026. New submissions and cross-lists only; replacements excluded. 537 unique new-or-cross records across cond-mat, quant-ph, hep-th, math-ph, cs.LG and stat.ML.",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "selected_count": 12,
+  "top_picks": [
+    "2612.47185",
+    "2612.46296",
+    "2612.45422"
+  ],
+  "zotero": {
+    "live_available": false,
+    "local_copy_checked": true,
+    "shortlist_exact_id_overlaps": [],
+    "shortlist_exact_title_overlaps": [],
+    "nearby_notes": [
+      {
+        "nearby_title": "Topological altermagnetic josephson junctions",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "nearby_title": "Quantum anomaly, non-hermitian skin effects, and entanglement entropy in open systems",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.47185",
+      "title": "Bound states and non-Hermitian skin effects on ordinary lattice defects",
+      "authors": "Aiden J. Mains, Jiaxin Zhong, Yun Jing, Bitan Roy",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Materials Science (cond-mat.mtrl-sci); Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "non-Hermitian"
+      ],
+      "url": "https://arxiv.org/abs/2612.47185",
+      "why_zh": "普通晶格缺陷上的拓扑束缚态与非厄米趋肤积累，含声学实验。"
+    },
+    {
+      "id": "2612.46296",
+      "title": "Antisymmetric spin transport in antiferroaxial altermagnets",
+      "authors": "Hikaru Watanabe",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "spin transport"
+      ],
+      "url": "https://arxiv.org/abs/2612.46296",
+      "why_zh": "g 波、i 波反铁轴交错磁的反对称自旋霍尔与自旋能斯特响应。"
+    },
+    {
+      "id": "2612.46282",
+      "title": "Distinguishing magnetic and scalar modulations in layered d-wave altermagnets",
+      "authors": "Meysam Bagheri Tagani, Carmine Autieri, Sahar Izadi Vishkayi",
+      "subjects": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.46282",
+      "why_zh": "区分层状 d 波交错磁中的磁调制与标量调制。"
+    },
+    {
+      "id": "2612.45436",
+      "title": "Symmetry constraints on non-Markovian master equations",
+      "authors": "Alessandra Colla, Andrea Smirne",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "open systems"
+      ],
+      "url": "https://arxiv.org/abs/2612.45436",
+      "why_zh": "非马尔可夫时间局域主方程的对称性约束。"
+    },
+    {
+      "id": "2612.45422",
+      "title": "Fermionic mixed-state entanglement from correlations alone",
+      "authors": "Ali G. Moghaddam, Saeed H. Abedinpour, Teemu Ojanen",
+      "subjects": "Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Strongly Correlated Electrons (cond-mat.str-el)",
+      "status": "new",
+      "tags": [
+        "entanglement"
+      ],
+      "url": "https://arxiv.org/abs/2612.45422",
+      "why_zh": "只用两点关联探测费米子混合态纠缠。"
+    },
+    {
+      "id": "2612.45880",
+      "title": "Contact-induced dark states and photon-assisted transport in a driven quasiperiodic Su-Schrieffer-Heeger ring",
+      "authors": "Aaitijhya Goswami, Malay Kumar Bandyopadhyay",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "Floquet"
+      ],
+      "url": "https://arxiv.org/abs/2612.45880",
+      "why_zh": "周期驱动下准周期 SSH 环的接触暗态与光子辅助输运。"
+    },
+    {
+      "id": "2612.46451",
+      "title": "Hamiltonian engineering on Rydberg atom arrays with sub-ensemble controls",
+      "authors": "Alessandro Santini, Harold Erbin, Guillaume Villaret, Vittorio Vitale",
+      "subjects": "Quantum Physics (quant-ph) ; Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "Floquet"
+      ],
+      "url": "https://arxiv.org/abs/2612.46451",
+      "why_zh": "里德堡阵列上用子系综周期驱动工程相互作用图。"
+    },
+    {
+      "id": "2612.45743",
+      "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
+      "authors": "Seth Dale, Carolyn Koh, Dinesh Mehta",
+      "subjects": "Machine Learning (cs.LG)",
+      "status": "new",
+      "tags": [
+        "physics-informed learning"
+      ],
+      "url": "https://arxiv.org/abs/2612.45743",
+      "why_zh": "用单次 softmax 读出做物理信息算子学习。"
+    },
+    {
+      "id": "2612.46490",
+      "title": "Quantum Equilibrium Propagation without Waiting for a Steady State",
+      "authors": "Shi-Gen Li, Shengjun Wu, Hua-Lei Yin, Zeng-Bing Chen",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum machine learning"
+      ],
+      "url": "https://arxiv.org/abs/2612.46490",
+      "why_zh": "量子平衡传播不必等到稳态。"
+    },
+    {
+      "id": "2612.46354",
+      "title": "Electron spin-bath limited coherence of the $V_B^-$ center in hexagonal boron nitride",
+      "authors": "Dániel Tibor Pozsár, Adalbert Tibiássy, András Tárkányi, Roland Weiszmüller, Zoltán Tajkov, Vincent Jacques, László Oroszlány, Viktor Ivády",
+      "subjects": "Materials Science (cond-mat.mtrl-sci) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.46354",
+      "why_zh": "hBN 中 VB- 自旋相干受电子自旋库限制。"
+    },
+    {
+      "id": "2612.46289",
+      "title": "Saturation of Critical Metrological Gain at Low Detection Efficiency",
+      "authors": "Yingjie Fan, Wenkui Ding, Xiaoguang Wang, Y-M. Du",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.46289",
+      "why_zh": "低探测效率下临界计量增益的饱和。"
+    },
+    {
+      "id": "2612.47106",
+      "title": "Optical control of surface Dirac states and bulk topology in Bi2Se3",
+      "authors": "Victor Bernal, Oliver Lira, Camilo Granados, Michael Chini, Alexis Chacón",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Materials Science (cond-mat.mtrl-sci); Optics (physics.optics)",
+      "status": "new",
+      "tags": [
+        "topology",
+        "driven systems"
+      ],
+      "url": "https://arxiv.org/abs/2612.47106",
+      "why_zh": "双色光场调控 Bi2Se3 表面狄拉克态与体拓扑。"
+    }
+  ]
+}
