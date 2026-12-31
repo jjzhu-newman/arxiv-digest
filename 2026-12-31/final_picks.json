@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-31",
+  "listing_label": "Thursday, 31 December 2026",
+  "batch_note": "Regular announcement. Category new pages show Thursday, 31 December 2026. New submissions and cross-lists only; replacements excluded. 608 unique new-or-cross records across cond-mat, quant-ph, hep-th, math-ph, cs.LG and stat.ML.",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "selected_count": 13,
+  "top_picks": [
+    "2612.47236",
+    "2612.47876",
+    "2612.48028"
+  ],
+  "zotero": {
+    "live_available": false,
+    "local_copy_checked": true,
+    "shortlist_exact_id_overlaps": [],
+    "shortlist_exact_title_overlaps": [],
+    "nearby_notes": [
+      {
+        "nearby_title": "Topological altermagnetic josephson junctions",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "nearby_title": "Quantum exceptional points of non-hermitian hamiltonians and liouvillians: The effects of quantum jumps",
+        "relation": "same topic, not the same paper"
+      },
+      {
+        "nearby_title": "Neural-network quantum states for many-body physics",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.47236",
+      "title": "Entanglement crossover at the merging of imaginary Dirac points",
+      "authors": "Francisco Salvado-Dias, Federico Roccati",
+      "subjects": "Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "status": "new",
+      "tags": [
+        "non-Hermitian",
+        "entanglement"
+      ],
+      "url": "https://arxiv.org/abs/2612.47236",
+      "why_zh": "虚狄拉克点合并时，有损耗自由费米子稳态纠缠的对数系数突然消失。"
+    },
+    {
+      "id": "2612.48929",
+      "title": "Jump-induced quantum exceptional points in the dissipative Jaynes-Cummings model",
+      "authors": "Aritra Ghosh, Adam Miranowicz",
+      "subjects": "Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Statistical Mechanics (cond-mat.stat-mech); Atomic Physics (physics.atom-ph); Optics (physics.optics)",
+      "status": "new",
+      "tags": [
+        "non-Hermitian",
+        "open systems"
+      ],
+      "url": "https://arxiv.org/abs/2612.48929",
+      "why_zh": "量子跳跃在耗散 Jaynes-Cummings 模型中产生跨扇区刘维尔例外点。"
+    },
+    {
+      "id": "2612.47876",
+      "title": "Quantum hyperspin Hall insulator",
+      "authors": "Yang Liu, Cong Yang, Shihao Zhang",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.47876",
+      "why_zh": "超自旋守恒给出交错磁中的量子超自旋霍尔绝缘体。"
+    },
+    {
+      "id": "2612.48028",
+      "title": "Néel-Order-Driven Large Anomalous Hall Effect in a Metallic Near-Room-Temperature Altermagnet",
+      "authors": "Banik Rai, Nayana Devaraj, Sandip Kumar Kuila, Sourav Kanthal, Matthias Gutmann, Khokan Bhattacharya, Jhuma Sannigrahi, Mayukh Majumder, Partha Pratim Jana, Chandra Shekhar, Claudia Felser, Awadhesh Narayan, Nitesh Kumar",
+      "subjects": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "altermagnetism",
+        "spintronics"
+      ],
+      "url": "https://arxiv.org/abs/2612.48028",
+      "why_zh": "近室温金属交错磁候选 MnPtAl 中由奈尔序主导的大反常霍尔效应。"
+    },
+    {
+      "id": "2612.47669",
+      "title": "Cubanite CuFe$_2$S$_3$: An earth-abundant altermagnet candidate with magnetic order at room temperature",
+      "authors": "Tomas Rojas, Ruhi Thorat",
+      "subjects": "Materials Science (cond-mat.mtrl-sci) ; Strongly Correlated Electrons (cond-mat.str-el)",
+      "status": "new",
+      "tags": [
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.47669",
+      "why_zh": "室温有序的矿物古巴矿被提出为 d 波交错磁候选。"
+    },
+    {
+      "id": "2612.48491",
+      "title": "Competing spin torques and current-polarity-controlled deterministic switching of antiferromagnets",
+      "authors": "Yizhuo Song, Jiahao Shentu, Chen Wang, Qing Zhang, Jia Zhang",
+      "subjects": "Materials Science (cond-mat.mtrl-sci)",
+      "status": "new",
+      "tags": [
+        "spintronics",
+        "altermagnetism"
+      ],
+      "url": "https://arxiv.org/abs/2612.48491",
+      "why_zh": "场型与阻尼型自旋力矩竞争，并以交错磁 CrSb 核对电流极性控制的翻转。"
+    },
+    {
+      "id": "2612.47812",
+      "title": "Open quantum systems with strong symmetries: Multiplicity-space reduction of steady states and spectra",
+      "authors": "Fei Liu, Jiahao Zhou, Jiayin Gu",
+      "subjects": "Statistical Mechanics (cond-mat.stat-mech) ; Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "open systems"
+      ],
+      "url": "https://arxiv.org/abs/2612.47812",
+      "why_zh": "强对称开放系统的 Lindblad 动力学可约化到重数空间，给出稳态与谱。"
+    },
+    {
+      "id": "2612.48238",
+      "title": "Stable long-range multipartite entanglement from a single local pump",
+      "authors": "Revathy B. S, Nigel R. Cooper, Shovan Dutta",
+      "subjects": "Quantum Physics (quant-ph) ; Quantum Gases (cond-mat.quant-gas); Strongly Correlated Electrons (cond-mat.str-el)",
+      "status": "new",
+      "tags": [
+        "entanglement",
+        "open systems"
+      ],
+      "url": "https://arxiv.org/abs/2612.48238",
+      "why_zh": "星形网络中心的单个非相干泵可自主稳定长程多体纠缠。"
+    },
+    {
+      "id": "2612.48409",
+      "title": "Floquet-Controlled Topological Magnetothermodynamics in Haldane Model Materials: Role of Zeroth Landau Levels and Spectral Asymmetry",
+      "authors": "Muzamil Shah",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "status": "new",
+      "tags": [
+        "Floquet",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.48409",
+      "why_zh": "离共振圆偏振光下，零朗道能级谱不对称进入 Haldane 材料的磁场反对称热力学。"
+    },
+    {
+      "id": "2612.48004",
+      "title": "Parameterized quantum annealing strategy for many-body neural network quantum states",
+      "authors": "Cunyuan Jiang, Peng Xu, Shilei Su",
+      "subjects": "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "status": "new",
+      "tags": [
+        "neural-network quantum states"
+      ],
+      "url": "https://arxiv.org/abs/2612.48004",
+      "why_zh": "参数化量子退火改善横场伊辛模型神经网络量子态的优化。"
+    },
+    {
+      "id": "2612.47922",
+      "title": "BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws",
+      "authors": "Anju Bedwal, Naga Raju Gande, Alexander Heinlein",
+      "subjects": "Fluid Dynamics (physics.flu-dyn) ; Machine Learning (cs.LG); Mathematical Physics (math-ph)",
+      "status": "cross",
+      "tags": [
+        "PINN"
+      ],
+      "url": "https://arxiv.org/abs/2612.47922",
+      "why_zh": "辅助网络学习双曲守恒律残差的逐方程权重，减轻间断附近的过度平滑。"
+    },
+    {
+      "id": "2612.48410",
+      "title": "Imaging two-dimensional magnetic fields by reversing quantum scrambling",
+      "authors": "Changhao Li, Eliott Rosenberg, Ryan Byrne, Adrian Tan, William J. Zeng, Pedram Roushan",
+      "subjects": "Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech)",
+      "status": "new",
+      "tags": [
+        "quantum sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.48410",
+      "why_zh": "超导阵列上的全局回波逆转量子 scrambling，用于重建二维磁场。"
+    },
+    {
+      "id": "2612.49146",
+      "title": "Agentic exploration of topological quantum matter",
+      "authors": "Qicheng Tang, Liangdong Hu, Naixu Guo, Wei Zhu, Jiaqi Cai",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el) ; Mathematical Physics (math-ph); Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "topology",
+        "AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.49146",
+      "why_zh": "语言模型代理结合规则校验和数值计算，探索拓扑序的范畴与晶格实现。"
+    }
+  ]
+}
