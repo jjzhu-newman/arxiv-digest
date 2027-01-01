@@ -1,0 +1,241 @@
+{
+  "date": "2027-01-01",
+  "listing_label": "Friday, 1 January 2027",
+  "batch_note": "Regular announcement. Category new pages show Friday, 1 January 2027, corresponding to the Thursday 31 December 2026 20:00 ET announcement. New submissions and cross-lists only; replacements excluded. 651 unique new-or-cross records across cond-mat, quant-ph, hep-th, math-ph, cs.LG and stat.ML.",
+  "categories": [
+    "cond-mat",
+    "quant-ph",
+    "hep-th",
+    "math-ph",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "selected_count": 16,
+  "top_picks": [
+    "2612.49829",
+    "2612.51140",
+    "2612.49803"
+  ],
+  "zotero": {
+    "live_available": false,
+    "local_copy_checked": true,
+    "shortlist_exact_id_overlaps": [],
+    "shortlist_exact_title_overlaps": [],
+    "nearby_notes": [
+      {
+        "nearby_title": "Chiral magnons in altermagnetic RuO2",
+        "relation": "same topic, not the same paper"
+      }
+    ]
+  },
+  "picks": [
+    {
+      "id": "2612.49829",
+      "title": "Entanglement-assisted conditional non-Hermitian sensing with trapped ions",
+      "authors": "B. Wang, W.-F. Yuan, G.-Y. Ding, W.-Q. Ding, H.-J. Du, J.-C. Li, F. Zhou, J.-Q. Zhang, T.-P. Xiong, M. Feng",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "non-Hermitian",
+        "entanglement",
+        "quantum sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.49829",
+      "why_zh": "离子阱实验表明，纠缠可在特定时间窗提高条件非厄米传感的量子 Fisher 信息。"
+    },
+    {
+      "id": "2612.50849",
+      "title": "Momentum-Space Hierarchy of Exceptional-Point Singularities in Non-Hermitian Harper Rings",
+      "authors": "Zheng Wei, Xin-Ran Ma, Fei Yang",
+      "subjects": "Optics (physics.optics) ; Other Condensed Matter (cond-mat.other)",
+      "status": "cross",
+      "tags": [
+        "non-Hermitian",
+        "exceptional point"
+      ],
+      "url": "https://arxiv.org/abs/2612.50849",
+      "why_zh": "非互易 Harper 环上多个二阶例外点同时出现时，极点阶数和劈裂幂次还取决于布拉格散射步数。"
+    },
+    {
+      "id": "2612.49835",
+      "title": "Measurement Selects the Berry Connections in Non-Hermitian Wave-Packet Dynamics",
+      "authors": "Tao Jiang, Haiyang Yu, Li-Chen Zhao",
+      "subjects": "Quantum Physics (quant-ph) ; Quantum Gases (cond-mat.quant-gas); Mathematical Physics (math-ph)",
+      "status": "new",
+      "tags": [
+        "non-Hermitian",
+        "Berry connection"
+      ],
+      "url": "https://arxiv.org/abs/2612.49835",
+      "why_zh": "非厄米波包动力学中，可观测贝里联络由位置期望值的测量定义选取。"
+    },
+    {
+      "id": "2612.50383",
+      "title": "Topological Reconnections and Directional Scaling of Complex Mobility Contours",
+      "authors": "Xiang-Ping Jiang, Kaiyuan Cao, Lijiong Shen, Hongsheng Hou, Lei Pan",
+      "subjects": "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "status": "new",
+      "tags": [
+        "non-Hermitian",
+        "localization"
+      ],
+      "url": "https://arxiv.org/abs/2612.50383",
+      "why_zh": "非厄米马赛克链的复迁移率轮廓重连由多项式临界值控制。"
+    },
+    {
+      "id": "2612.50838",
+      "title": "Circulation of attracting and repelling limit cycles in Liouvillian eigenoperators",
+      "authors": "Kilian Seibold",
+      "subjects": "Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Statistical Mechanics (cond-mat.stat-mech); Chaotic Dynamics (nlin.CD)",
+      "status": "new",
+      "tags": [
+        "open quantum systems",
+        "Liouvillian"
+      ],
+      "url": "https://arxiv.org/abs/2612.50838",
+      "why_zh": "排斥极限环出现在较快衰减刘维尔模的左本征算符中。"
+    },
+    {
+      "id": "2612.51140",
+      "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
+      "authors": "Alex Moorhouse, Enrico Di Lucente, Michele Simoncelli",
+      "subjects": "Materials Science (cond-mat.mtrl-sci) ; Strongly Correlated Electrons (cond-mat.str-el)",
+      "status": "new",
+      "tags": [
+        "altermagnet",
+        "magnon"
+      ],
+      "url": "https://arxiv.org/abs/2612.51140",
+      "why_zh": "钴掺杂 FeSb2 的无序构型仍可保留 d 波手征磁振子纹理。"
+    },
+    {
+      "id": "2612.49606",
+      "title": "Inelastic Scattering Between Propagating and Domain-Wall-Bound Magnons in Altermagnets",
+      "authors": "Chuhan Liu, Zhaozhuo Zeng, Zhejunyu Jin, Jie Liu, Peng Yan",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall)",
+      "status": "new",
+      "tags": [
+        "altermagnet",
+        "magnon"
+      ],
+      "url": "https://arxiv.org/abs/2612.49606",
+      "why_zh": "交错磁畴壁上的三磁振子散射可按频率窗口选择出射磁振子手性。"
+    },
+    {
+      "id": "2612.49733",
+      "title": "Altermagnetic control of singlet-triplet pairing competition under nonlocal attraction",
+      "authors": "Shuning Tan, Jiayi Shi, Zhe Li, Minghuan Zeng, Huaiming Guo, Tao Ying, Ho-Kin Tang, Zhangkai Cao, Su-Huai Wei",
+      "subjects": "Superconductivity (cond-mat.supr-con)",
+      "status": "new",
+      "tags": [
+        "altermagnet",
+        "superconductivity"
+      ],
+      "url": "https://arxiv.org/abs/2612.49733",
+      "why_zh": "交错磁能带几何可把近邻吸引下的配对竞争推向等自旋 p 波。"
+    },
+    {
+      "id": "2612.50585",
+      "title": "On the fate of the anomalous edge modes in cavity quantum materials with many fermions",
+      "authors": "Valentina C. Barroso, Pablo S. Cornaglia, Gonzalo Usaj",
+      "subjects": "Mesoscale and Nanoscale Physics (cond-mat.mes-hall) ; Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "Floquet",
+        "cavity",
+        "topology"
+      ],
+      "url": "https://arxiv.org/abs/2612.50585",
+      "why_zh": "多费米子腔材料中泡利阻塞关掉拓扑极化子能隙，反常边缘模在线性输运中不可见。"
+    },
+    {
+      "id": "2612.50134",
+      "title": "Berry-Phase Control and Quantum Metrology of Synthetic Weyl Geometry in Acoustically Driven Confined Systems",
+      "authors": "Reza Moazzemi",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "Floquet",
+        "quantum metrology",
+        "Weyl"
+      ],
+      "url": "https://arxiv.org/abs/2612.50134",
+      "why_zh": "声学驱动受限体系中的合成外尔几何、Floquet 准能谱与量子计量。"
+    },
+    {
+      "id": "2612.51024",
+      "title": "Criticality enables optimal quantum sensing with noisy detectors",
+      "authors": "Wojciech Górecki, Francesco Albarelli, Simone Felicetti, Roberto Di Candia",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum sensing",
+        "criticality"
+      ],
+      "url": "https://arxiv.org/abs/2612.51024",
+      "why_zh": "探测效率有限时，临界参量共振器仍可接近量子传感的基本精度界。"
+    },
+    {
+      "id": "2612.49244",
+      "title": "Quantum-Limited Polarimetric Detection of Fluctuating Targets Under Coherent-State Illumination",
+      "authors": "Salman Liaquat",
+      "subjects": "Quantum Physics (quant-ph) ; Signal Processing (eess.SP)",
+      "status": "new",
+      "tags": [
+        "quantum radar",
+        "sensing"
+      ],
+      "url": "https://arxiv.org/abs/2612.49244",
+      "why_zh": "相干态照明下偏振-时间编码的量子极限起伏目标探测。"
+    },
+    {
+      "id": "2612.49803",
+      "title": "Dual-branch Neural Quantum States",
+      "authors": "Wenli Duan, Lu Zhong, Lei Wang, Pan Zhang, Ying Tang",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el) ; Disordered Systems and Neural Networks (cond-mat.dis-nn); Machine Learning (cs.LG); Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "neural quantum states"
+      ],
+      "url": "https://arxiv.org/abs/2612.49803",
+      "why_zh": "双分支神经网络量子态兼顾对称性与自回归采样。"
+    },
+    {
+      "id": "2612.51148",
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "authors": "Shouvik Sur, Sayan Mitra, Chandan Setty",
+      "subjects": "Strongly Correlated Electrons (cond-mat.str-el) ; Machine Learning (cs.LG); Computational Physics (physics.comp-ph); Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "neural quantum states"
+      ],
+      "url": "https://arxiv.org/abs/2612.51148",
+      "why_zh": "用小尺寸精确对角化数据训练卷积网络，外推更大体系多体本征态。"
+    },
+    {
+      "id": "2612.49831",
+      "title": "HiQ-CEEN: High-order causality-enforced evolutional networks with quasi-Newton optimization for long-time integration of PDEs",
+      "authors": "Heechang Kim, Seojun Myeong, Jae Hyuk Lim, Kyongmin Yeo, Minseok Choi",
+      "subjects": "Machine Learning (cs.LG)",
+      "status": "new",
+      "tags": [
+        "physics-informed neural networks"
+      ],
+      "url": "https://arxiv.org/abs/2612.49831",
+      "why_zh": "因果演化网络推广到高阶隐式龙格-库塔，用于偏微分方程长时间积分。"
+    },
+    {
+      "id": "2612.50858",
+      "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
+      "authors": "Muchun Yang, Xi Huang, Di Luo",
+      "subjects": "Quantum Physics (quant-ph)",
+      "status": "new",
+      "tags": [
+        "quantum machine learning",
+        "quantum jumps"
+      ],
+      "url": "https://arxiv.org/abs/2612.50858",
+      "why_zh": "量子跳跃学习给出无梯度量子机器学习的收敛与推广保证。"
+    }
+  ]
+}
